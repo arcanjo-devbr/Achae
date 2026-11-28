@@ -31,6 +31,7 @@ export class UsuarioMapper extends AbstractMapper<
       nome: usuario.nome,
       telefone: usuario.telefone,
       cidade: cidade.identificador,
+      cidade_nome: cidade.nome,
       trabalhos: vinculosProfissionais.map((vinculo) => {
         const profissao = vinculo.profissao;
         const categoria = profissao?.categoriaProfissional;
@@ -40,8 +41,8 @@ export class UsuarioMapper extends AbstractMapper<
 
         return {
           id: vinculo.identificador,
-          profissao: profissao.especialidade,
-          categoria: categoria.categoria,
+          profissao: profissao.nome,
+          categoria: categoria.nome,
           status: vinculo.status,
           descricao: vinculo.descricao,
         };

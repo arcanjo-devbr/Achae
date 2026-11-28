@@ -13,7 +13,3 @@ export type ProfissaoResponseDTO = Readonly<{
   nome: string;
   categoria_profissional: number;
 }>;
-
-export type CidadesResponseDTO = readonly CidadeResponseDTO[];
-export type CategoriasResponseDTO = readonly CategoriaResponseDTO[];
-export type ProfissoesResponseDTO = readonly ProfissaoResponseDTO[];
